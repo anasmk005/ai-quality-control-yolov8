@@ -1,0 +1,5 @@
+[
+  {"class_name": "grain", "confidence": 0.94, "bbox": [120, 80, 180, 150]},
+  {"class_name": "grain", "confidence": 0.88, "bbox": [210, 95, 268, 160]},
+  {"class_name": "grain", "confidence": 0.91, "bbox": [300, 70, 355, 145]}
+]

@@ -1,0 +1,6 @@
+{
+  "model_path": "yolov8n.pt",
+  "confidence_threshold": 0.5,
+  "expected_classes": ["grain"],
+  "forbidden_classes": ["defect", "foreign_object"]
+}
